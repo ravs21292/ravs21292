@@ -1,8 +1,9 @@
 # Hi, I'm Ravinder Singh 👋
 
-Software Engineer with 7+ years of experience building scalable backend systems, distributed services, DATA & AI-powered platforms.
+Senior Backend Engineer with 7+ years of experience building distributed systems, event-driven platforms, and AI-powered
+backend services.
 
-I specialize in Python backend development, distributed architectures, data pipelines, and LLM/GenAI systems deployed on AWS.
+I specialize in Python, scalable APIs, microservices, real-time data processing, and AI infrastructure.
 
 📍 Brampton, Ontario, Canada  
 📧 sravinder2107@gmail.com  
