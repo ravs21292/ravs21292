@@ -84,7 +84,7 @@ Key features:
 
 Technologies: Node.js • Express.js • Python • FastAPI • XGBoost • MongoDB • Redis • React • Socket.IO • Docker
 
-## Multi-Model LLM Chatbot with Intent Routing
+## [Multi-Model LLM Chatbot with Intent Routing](https://github.com/ravs21292/mutli-tenant-saas-demo)
 Built an intelligent chatbot capable of routing queries to different LLM models based on intent classification.
 
 Key features:
