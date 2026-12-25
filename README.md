@@ -43,15 +43,10 @@ OpenAI • Anthropic • Llama
 PyTorch • Scikit-learn • XGBoost
 
 ## Data Engineering
-Kafka  
-ETL Pipelines  
-Airflow
+Kafka,  ETL Pipelines, Airflow
 
 ## Databases
-PostgreSQL  
-MongoDB  
-SQL  
-Vector Databases (Pinecone, ChromaDB, OpenSearch)
+PostgreSQL, MongoDB, SQL, Vector Databases (Pinecone, ChromaDB, OpenSearch)
 
 ## Cloud & DevOps
 AWS (EC2, S3, RDS, Lambda, ECS, SQS, DynamoDB, Bedrock)  
@@ -65,7 +60,29 @@ React • Redux • TypeScript • Material UI
 ---
 
 # 🚀 Featured Projects
+## [EV Fleet Telematics & Distributed AI Data Platform](https://github.com/ravs21292/EV-Demo-Platform-Kafka-K8/)
 
+Built an event-driven EV fleet telematics platform that continuously streams
+simulated vehicle sensor data through Kafka, processes it using distributed
+workers, and enables semantic search over privacy-safe fleet alerts.
+
+Key features:
+
+• Continuous IoT telemetry streaming using a simulated edge gateway
+• Event-driven architecture with Kafka producers and consumers
+• Distributed ingestion, ETL, embedding, and indexing workers
+• PII redaction before storing and embedding alert narratives
+• Semantic alert search using PostgreSQL and pgvector
+• Grounded fleet operator answers with supporting citations
+• Kafka consumer scaling with Kubernetes and KEDA
+• Real-time fleet monitoring using React dashboards
+• Observability using Prometheus and Grafana
+• Containerized local infrastructure using Docker Compose
+
+Technologies: Python • FastAPI • Apache Kafka • PostgreSQL • pgvector •
+Kubernetes • KEDA • Docker • React • Prometheus • Grafana
+
+---
 ## [AI-Powered Freight & Logistics Management Platform](https://github.com/ravs21292/ai-logistic-management-tool)
 Built a full-stack logistics management platform connecting shippers, carriers, and administrators, with an intelligent freight pricing engine powered by machine learning.
 
@@ -83,6 +100,8 @@ Key features:
 • Monitoring and observability using Prometheus and Grafana
 
 Technologies: Node.js • Express.js • Python • FastAPI • XGBoost • MongoDB • Redis • React • Socket.IO • Docker
+
+---
 
 ## [Multi-Model LLM Chatbot with Intent Routing](https://github.com/ravs21292/mutli-tenant-saas-demo)
 Built an intelligent chatbot capable of routing queries to different LLM models based on intent classification.
@@ -115,28 +134,6 @@ Key features:
 Technologies:
 Python • React • PostgreSQL • Docker • AWS
 
----
-## [EV Fleet Telematics & Distributed AI Data Platform](https://github.com/ravs21292/EV-Demo-Platform-Kafka-K8/)
-
-Built an event-driven EV fleet telematics platform that continuously streams
-simulated vehicle sensor data through Kafka, processes it using distributed
-workers, and enables semantic search over privacy-safe fleet alerts.
-
-Key features:
-
-• Continuous IoT telemetry streaming using a simulated edge gateway
-• Event-driven architecture with Kafka producers and consumers
-• Distributed ingestion, ETL, embedding, and indexing workers
-• PII redaction before storing and embedding alert narratives
-• Semantic alert search using PostgreSQL and pgvector
-• Grounded fleet operator answers with supporting citations
-• Kafka consumer scaling with Kubernetes and KEDA
-• Real-time fleet monitoring using React dashboards
-• Observability using Prometheus and Grafana
-• Containerized local infrastructure using Docker Compose
-
-Technologies: Python • FastAPI • Apache Kafka • PostgreSQL • pgvector •
-Kubernetes • KEDA • Docker • React • Prometheus • Grafana
 ---
 
 # 📊 Engineering Interests
