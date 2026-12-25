@@ -66,6 +66,24 @@ React • Redux • TypeScript • Material UI
 
 # 🚀 Featured Projects
 
+## AI-Powered Freight & Logistics Management Platform
+Built a full-stack logistics management platform connecting shippers, carriers, and administrators, with an intelligent freight pricing engine powered by machine learning.
+
+Key features:
+
+• Role-based portals for shippers, carriers, and administrators
+• AI-powered freight price recommendations using XGBoost
+• Intelligent carrier bid evaluation and fair price prediction
+• Node.js and Python FastAPI microservices integration
+• MongoDB transactions with replica set architecture
+• Redis integration for backend performance
+• Real-time communication using Socket.IO
+• Fault-tolerant pricing with historical data fallback
+• Containerized infrastructure with Docker
+• Monitoring and observability using Prometheus and Grafana
+
+Technologies: Node.js • Express.js • Python • FastAPI • XGBoost • MongoDB • Redis • React • Socket.IO • Docker
+## [AI-Powered Freight & Logistics Management Platform](https://github.com/ravs21292/ai-logistic-management-tool)
 ## Multi-Model LLM Chatbot with Intent Routing
 Built an intelligent chatbot capable of routing queries to different LLM models based on intent classification.
 
