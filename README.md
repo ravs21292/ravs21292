@@ -66,7 +66,7 @@ React • Redux • TypeScript • Material UI
 
 # 🚀 Featured Projects
 
-## AI-Powered Freight & Logistics Management Platform (https://github.com/ravs21292/ai-logistic-management-tool)
+## [AI-Powered Freight & Logistics Management Platform] (https://github.com/ravs21292/ai-logistic-management-tool)
 Built a full-stack logistics management platform connecting shippers, carriers, and administrators, with an intelligent freight pricing engine powered by machine learning.
 
 Key features:
