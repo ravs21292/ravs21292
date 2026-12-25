@@ -14,16 +14,15 @@ I specialize in Python, scalable APIs, microservices, real-time data processing,
 
 # 👨‍💻 About Me
 
-I am a backend-focused engineer with strong experience designing scalable APIs, microservices architectures, and data-driven systems. My work includes building production backend architecture, AI platforms using LLMs, RAG pipelines, vector databases, and distributed streaming systems.
+# About Me
 
-I enjoy solving complex engineering problems involving:
+I enjoy designing and building systems involving:
 
-- distributed systems
-- real-time data pipelines
-- cloud infrastructure
-- AI-driven platforms
-
-My experience spans startups and enterprise systems where reliability, scalability, and performance are critical.
+• Distributed and event-driven architectures
+• Scalable backend APIs and microservices
+• Real-time streaming and data pipelines
+• AI-powered applications and RAG systems
+• Cloud-native infrastructure and observability
 
 ---
 
