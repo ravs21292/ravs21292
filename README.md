@@ -116,22 +116,27 @@ Technologies:
 Python • React • PostgreSQL • Docker • AWS
 
 ---
+## [EV Fleet Telematics & Distributed AI Data Platform](https://github.com/ravs21292/EV-Demo-Platform-Kafka-K8/)
 
-## Kafka-Based ETL Data Pipeline
+Built an event-driven EV fleet telematics platform that continuously streams
+simulated vehicle sensor data through Kafka, processes it using distributed
+workers, and enables semantic search over privacy-safe fleet alerts.
 
-Designed a distributed ETL pipeline processing over 100K sensor records with high throughput.
+Key features:
 
-Key capabilities:
+• Continuous IoT telemetry streaming using a simulated edge gateway
+• Event-driven architecture with Kafka producers and consumers
+• Distributed ingestion, ETL, embedding, and indexing workers
+• PII redaction before storing and embedding alert narratives
+• Semantic alert search using PostgreSQL and pgvector
+• Grounded fleet operator answers with supporting citations
+• Kafka consumer scaling with Kubernetes and KEDA
+• Real-time fleet monitoring using React dashboards
+• Observability using Prometheus and Grafana
+• Containerized local infrastructure using Docker Compose
 
-• Kafka KRaft cluster architecture  
-• Multi-producer / consumer design  
-• <100ms processing latency  
-• PostgreSQL bulk ingestion optimization  
-• Containerized deployment
-
-Technologies:
-Kafka • Python • PostgreSQL • Docker
-
+Technologies: Python • FastAPI • Apache Kafka • PostgreSQL • pgvector •
+Kubernetes • KEDA • Docker • React • Prometheus • Grafana
 ---
 
 # 📊 Engineering Interests
